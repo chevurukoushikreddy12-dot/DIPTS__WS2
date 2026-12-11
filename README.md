@@ -1,5 +1,4 @@
 # DIPTS__WS2
-# DIGITAL_IMAGE_PROCESSING_TECHNIQUES_WS2
 # YOLOv8 Real-Time Object Detection Using Webcam
 # NAME:CHEVURU KOUSHIK
 # REG.NO:212225240028
@@ -306,7 +305,8 @@ cap.release()
 5. Bounding boxes, object names, and confidence scores are displayed.
 6. The processed image appears in the Jupyter Notebook.
 # OUTPUT:
-![Uploading image.png…]()
+<img width="637" height="473" alt="image" src="https://github.com/user-attachments/assets/c7ede529-305a-4d12-82c1-5c31814439ce" />
+
 
 ## 8. Applications
 
